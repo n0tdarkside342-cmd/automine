@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip "areaminer-1.21.11-source (1).zip"
+      - run: unzip areaminer-v3.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
